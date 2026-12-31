@@ -496,7 +496,7 @@ bsddb_has_key(bsddbobject *dp, PyObject *args)
 		return NULL;
 	}
 
-	return PyLong_FromLong(status == 0);
+	return PyBool_FromLong(status == 0);
 }
 
 static PyObject *
